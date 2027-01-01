@@ -32,7 +32,7 @@
   "devDependencies": {
     "@types/jest": "^24.0.17",
     "@types/yaml": "1.0.2",
-    "jest": "^24.8.0"
+    "jest": "^30.5.2"
   },
   "keywords": [
     "aws",
